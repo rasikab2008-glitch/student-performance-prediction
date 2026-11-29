@@ -1,0 +1,90 @@
+tudent Performance Prediction System 🎓
+
+📌 Project Overview
+
+The Student Performance Prediction System is a beginner-level Machine Learning project that predicts a student's expected final score based on academic factors.
+
+The application uses Linear Regression and provides predictions through a simple Streamlit web interface.
+
+🎯 Problem Statement
+
+Student performance can be influenced by several academic factors, including study hours, attendance, previous marks, and assignment completion.
+
+This project explores how these factors can be used to estimate a student's final score.
+
+🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Streamlit
+- Pickle
+
+✨ Features
+
+- Enter study hours.
+- Enter attendance percentage.
+- Enter previous marks.
+- Enter assignment completion percentage.
+- Predict an estimated final score.
+- Simple interactive web interface.
+
+⚙️ Machine Learning Workflow
+
+1. Dataset creation
+2. Exploratory Data Analysis
+3. Data preprocessing
+4. Train-test splitting
+5. Linear Regression model training
+6. Model evaluation
+7. Prediction
+8. Streamlit application development
+
+🚀 How to Run the Project
+
+1. Install required libraries
+
+pip install pandas numpy matplotlib scikit-learn streamlit
+
+2. Run the application
+
+Make sure "app.py" and "student_model.pkl" are in the same folder.
+
+python -m streamlit run app.py
+
+3. Open the application
+
+Open the local URL displayed in your terminal.
+
+📊 Sample Prediction
+
+Example input:
+
+- Study Hours: 4
+- Attendance: 80%
+- Previous Marks: 70
+- Assignment Completion: 80%
+
+Example predicted score: 72.50
+
+This is an illustrative result from the current small sample dataset, not a validated real-world prediction.
+
+📚 Learning Outcomes
+
+- Understanding the Machine Learning workflow
+- Working with datasets using Pandas
+- Training a Linear Regression model
+- Making predictions using Scikit-learn
+- Building a web application using Streamlit
+
+⚠️ Limitations
+
+This is an initial learning prototype built using only 10 sample records. Its predictions are not suitable for real academic decisions. A larger, representative dataset and further validation are needed.
+
+👩‍💻 Author
+
+Rasika
+
+First Machine Learning Project | Learning by Building
